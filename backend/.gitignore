@@ -1,0 +1,14 @@
+
+# Never upload database credentials
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Local editor settings
+.vscode/

@@ -1,0 +1,14 @@
+fastapi                 # Framework for building Python backend APIs.
+uvicorn[standard]       # ASGI server used to run FastAPI applications.
+sqlalchemy              # ORM library for database operations.
+pymysql                 # Connects Python applications to MySQL databases.
+python-dotenv           # Loads environment variables from a .env file.
+pydantic                # Validates and manages API request and response data.
+pandas                  # Used for data processing and analysis.
+numpy                   # Supports numerical and array operations.
+python-multipart        # Handles file uploads using multipart form data.
+PyJWT                   # Creates and verifies JSON Web Tokens for authentication.
+pwdlib[argon2]          # Securely hashes and verifies user passwords using Argon2.
+deepface                # Provides face recognition and facial verification.
+Pillow                  # Handles image loading, processing, and manipulation.
+opencv-python           # Processes images and captures face data using OpenCV.
